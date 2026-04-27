@@ -1,0 +1,28 @@
+name: "my-website"
+navbar:
+  title: "Yixuan He"
+  left:
+  - text: Home
+    href: index.html
+    icon: fas fa-circle-user
+  - text: Projects
+    href: projects.html
+    icon: fa-computer
+  - text: Curriculum Vitae
+    href: files/cv_full.pdf
+    icon: fa-paperclip
+  - text: About
+    href: about.html
+    icon: fas fa-book-open
+    
+  right:
+  - text: Github
+    href: https://github.com/yixuan-he425
+    icon: fa-github fab
+output_dir: docs
+output:
+  html_document:
+    theme: sandstone
+    css: style.css
+    includes: 
+      in_header: header.html

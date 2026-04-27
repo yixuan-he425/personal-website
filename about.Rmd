@@ -1,0 +1,14 @@
+---
+title: ""
+---
+
+<div class="page-header">
+  <h1>About This Site</h1>
+  <p class="lead">A short note on what this is and isn't.</p>
+</div>
+
+This website was created as part of a homework assignment for a course at Emory University. Some of the information and images included on this site may not be fully accurate and are intended for practice and educational purposes only.
+
+The site is built with [R Markdown](https://rmarkdown.rstudio.com/) and deployed via [GitHub Pages](https://pages.github.com/). The source code is available on [my GitHub](https://github.com/yixuan-he425/personal-website).
+
+If you have any questions or feedback, feel free to reach out via GitHub.

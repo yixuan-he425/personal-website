@@ -1,0 +1,27 @@
+---
+title: ""
+---
+
+<br>
+
+::: {.hero}
+
+::: {.column width="40%" style="text-align: center;"}
+```{r, echo=FALSE, fig.align='center', out.width='75%'}
+knitr::include_graphics("images/profile.png")
+```
+
+## Yixuan He
+:::
+
+::: {.column width="55%" style="vertical-align: middle;"}
+  Yixuan He is a Master of Science in Public Health student in Biostatistics at Emory University, where she is also pursuing a Data Science Certificate. She holds bachelor's degrees in Bioengineering and Computer Science and Technology from East China University of Science and Technology.
+
+  Her academic interests include public health, biostatistics, statistical modeling, data analysis, and machine learning applications in health research. She has experience using Python, R, and SQL for data analysis, predictive modeling, and reproducible research workflows.
+
+  Her research experience includes a published systematic review and meta-analysis on serious games, body composition, physical activity, and dietary change in children and adolescents, as well as machine learning projects related to heart disease prediction and primer design evaluation.
+
+
+:::
+
+:::

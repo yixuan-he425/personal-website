@@ -1,0 +1,32 @@
+---
+title: "Research & Projects"
+---
+
+A selection of things I've been working on.
+
+<a href="https://github.com/yixuan-he425/CABG-pneumonia-dashboard" class="project-card">
+  <h3>CABG Postoperative Pneumonia Dashboard</h3>
+  <p>An interactive flexdashboard visualizing annual incidence, cumulative burden, and patient-level risk-factor distributions of postoperative pneumonia among 13,650 isolated CABG patients from ACS-NSQIP (2015–2021). This dashboard provides descriptive context for downstream machine-learning prediction work.</p>
+  <span class="tag">R</span>
+  <span class="tag">flexdashboard</span>
+  <span class="tag">Plotly</span>
+  <span class="tag">ACS-NSQIP</span>
+</a>
+
+<a href="https://github.com/yixuan-he425/NBA-final-group_550_proj" class="project-card">
+  <h3>NBA Player Performance Analytics</h3>
+  <p>A data visualization and exploratory analysis project examining NBA player statistics across positions, age groups, and teams. The project highlights scoring efficiency, defensive performance, age-related trends, and team-level potential using summary graphics and comparative analysis.</p>
+  <span class="tag">R</span>
+  <span class="tag">Data Visualization</span>
+  <span class="tag">Sports Analytics</span>
+  <span class="tag">EDA</span>
+</a>
+
+<a href="https://github.com/yixuan-he425/Data-550-final-project4" class="project-card">
+  <h3>Heart Disease Dataset Summary Report</h3>
+  <p>A concise reproducible report using the Kaggle Heart Failure Prediction Dataset with 918 patient records and 12 clinical features. The report summarizes heart disease status and selected clinical characteristics through one summary table and one visualization.</p>
+  <span class="tag">R</span>
+  <span class="tag">Kaggle</span>
+  <span class="tag">Clinical Data</span>
+  <span class="tag">Summary Report</span>
+</a>
